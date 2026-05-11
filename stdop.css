@@ -1,0 +1,82 @@
+.mainc{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(1);
+}
+.ddd{
+    grid-column: 1/4;
+}
+.main{
+    grid-column: 4/13;
+}
+.ddd>ol>a>li{
+    margin: 1em;
+    font-size: 80%;
+}
+.ddd>ol>a>li{
+
+        padding: 1em;
+        margin-left: 0.2em;
+         display: flex;
+
+
+    
+    border-style:initial;
+    border-radius: 8%;
+    background-image: url(https://img.freepik.com/free-vector/business-background-vector-blue-abstract-style_53876-126697.jpg?semt=ais_hybrid&w=740&q=80);
+
+
+}
+.ddd{
+    font-size: 180% ;
+  
+
+}
+
+
+
+
+
+body{
+    background-image: url(pick/1778430526.png);
+}
+@media (max-width: 673px){
+    .ddd{
+        font-size: 100%;
+    }
+}
+@media (max-width: 356px){
+    .ddd{
+        font-size: 70%;
+    }
+}
+
+
+
+
+
+
+
+@media (max-width: 1000px){
+    .disc p{
+        font-size: 300%;
+    }
+    .disc h2{
+        font-size: 450%;
+    }
+    span{
+        font-size: 350%;
+    }
+}
+@media (max-width: 600px){
+        .disc p{
+        font-size: 200%;
+    }
+    .disc h2{
+        font-size: 300%;
+    }
+    span{
+        font-size: 250%;
+
+    }
+}
